@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.27703.2042
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TsunamiXmlForm", "TsunamiXmlForm\TsunamiXmlForm.csproj", "{35D5FC0A-C479-4A19-AD7E-DB7D5E13B01F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{35D5FC0A-C479-4A19-AD7E-DB7D5E13B01F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35D5FC0A-C479-4A19-AD7E-DB7D5E13B01F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{35D5FC0A-C479-4A19-AD7E-DB7D5E13B01F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{35D5FC0A-C479-4A19-AD7E-DB7D5E13B01F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B5907EBB-EA14-4EC9-82AE-D0B65BCA53BF}
+	EndGlobalSection
+EndGlobal
